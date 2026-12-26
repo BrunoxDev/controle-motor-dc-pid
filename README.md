@@ -3,7 +3,7 @@
 ![Capa do projeto](capa.svg)
 
 
-> Projeto de portfólio de **Bruno Henrique da Silva Magalhães** ([@BrunoxDev](https://github.com/BrunoxDev)), criado em **25/12/2026**.
+> Projeto que desenvolvi para o meu portfólio — sou o **Bruno Henrique da Silva Magalhães** ([@BrunoxDev](https://github.com/BrunoxDev)).
 > Skill: **Engenharia Mecatrônica (estudos) / Python** · Nível: **Intermediário**
 
 > 📚 Estudo de Engenharia Mecatrônica, área que estou cursando e na qual sigo me aprofundando.
@@ -17,10 +17,14 @@ python3 pid_motor.py
 ```
 Sem dependências externas. Edite os ganhos no topo do arquivo e rode de novo para comparar.
 
-## O que este projeto demonstra
-- Conceito de malha fechada e controlador PID
-- Modelagem simples de sistema dinâmico (1ª ordem)
-- Métricas de resposta: overshoot e tempo de acomodação
 
 ## Autor
-Bruno Henrique da Silva Magalhães — professor de Robótica Educacional e desenvolvedor Front-end, Back-end e Mobile, Guarulhos/SP.
+Eu, Bruno Henrique da Silva Magalhães — professor de Robótica Educacional e desenvolvedor, de Guarulhos/SP.
+
+## Habilidades desenvolvidas
+
+Neste projeto, desenvolvi e pratiquei:
+
+- Controle em malha fechada e controlador PID
+- Modelagem de sistema dinâmico de 1ª ordem
+- Análise de resposta: overshoot e tempo de acomodação
